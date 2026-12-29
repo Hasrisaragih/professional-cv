@@ -4,252 +4,287 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hasri Tri Maya Saragih - CV</title>
-
+<title>Hasri Tri Maya Saragih | Professional Portfolio</title>
+<meta name="description" content="Portfolio of Hasri Tri Maya Saragih, Chemistry graduate and Laboratory Staff.">
 <style>
-* { box-sizing: border-box; }
-
+:root {
+  --bg: #08111f;
+  --panel: #101d30;
+  --text: #edf4ff;
+  --muted: #a7b5ca;
+  --blue: #62a9ff;
+  --line: #26364d;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
 body {
-  font-family: Arial, sans-serif;
-  background: #eef1f5;
-  color: #263247;
-  margin: 0;
-  padding: 30px 15px;
-  line-height: 1.55;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
 }
-
-.cv {
-  max-width: 850px;
-  margin: auto;
-  background: white;
-  padding: 48px 55px;
-  box-shadow: 0 4px 20px #00000012;
-}
-
+a { color: var(--blue); text-decoration: none; }
+a:hover { color: white; }
 header {
-  border-bottom: 3px solid #19365b;
-  padding-bottom: 20px;
-  margin-bottom: 25px;
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(8,17,31,.95);
+  border-bottom: 1px solid var(--line);
+  padding: 15px 7%;
+  display: flex; justify-content: space-between;
+  align-items: center; flex-wrap: wrap; gap: 12px;
 }
-
-h1 {
-  color: #19365b;
-  font-size: 30px;
-  margin: 0;
-  letter-spacing: 1px;
+.logo { font-weight: bold; color: white; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+nav a { color: var(--muted); font-size: 13px; }
+nav a:hover { color: var(--blue); }
+main { max-width: 1100px; margin: auto; padding: 0 24px; }
+.hero {
+  min-height: 570px; display: flex; align-items: center;
+  justify-content: space-between; gap: 45px;
+  padding: 85px 0;
 }
-
-.subtitle {
-  color: #58708d;
-  font-size: 16px;
-  margin-top: 5px;
+.hero-text { max-width: 680px; }
+.eyebrow {
+  color: var(--blue); text-transform: uppercase;
+  letter-spacing: 3px; font-size: 12px; font-weight: bold;
 }
-
-.contact {
-  font-size: 12px;
-  color: #526174;
-  margin-top: 12px;
+h1 { font-size: clamp(38px, 6vw, 66px); line-height: 1.12; margin: 18px 0; }
+h1 span { color: var(--blue); }
+.hero p { color: var(--muted); max-width: 620px; }
+.profile {
+  width: 245px; height: 245px; border-radius: 50%;
+  object-fit: cover; border: 4px solid var(--blue);
+  background: var(--panel);
 }
-
-h2 {
-  color: #19365b;
-  font-size: 16px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  border-bottom: 1px solid #cbd5e1;
-  padding-bottom: 7px;
-  margin-top: 25px;
+.actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+.btn {
+  padding: 11px 20px; border-radius: 8px;
+  display: inline-block; font-weight: bold; font-size: 14px;
+  background: var(--blue); color: #07111f;
 }
-
-h3 {
-  font-size: 14px;
-  margin-bottom: 2px;
-  color: #243b5a;
+.btn.secondary { background: transparent; color: var(--blue); border: 1px solid var(--blue); }
+section { padding: 65px 0; border-top: 1px solid var(--line); }
+.section-label {
+  color: var(--blue); text-transform: uppercase;
+  letter-spacing: 2px; font-size: 12px; font-weight: bold;
 }
-
-p, li {
+h2 { font-size: 30px; margin: 8px 0 25px; }
+.about-text { color: var(--muted); max-width: 850px; }
+.stats {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 15px; margin-top: 28px;
+}
+.stat, .card {
+  background: var(--panel); border: 1px solid var(--line);
+  padding: 23px; border-radius: 12px;
+}
+.stat strong { display: block; font-size: 25px; color: var(--blue); }
+.stat span { color: var(--muted); font-size: 13px; }
+.card { margin-bottom: 17px; }
+.card h3 { font-size: 18px; margin-bottom: 4px; }
+.meta { color: var(--blue); font-size: 13px; margin-bottom: 12px; }
+.card p, .card li { color: var(--muted); font-size: 14px; }
+.card ul { padding-left: 20px; margin-top: 8px; }
+.skills {
+  display: flex; flex-wrap: wrap; gap: 10px;
+}
+.skill {
+  border: 1px solid #355276; background: #122640;
+  color: #c8e1ff; padding: 9px 14px;
+  border-radius: 20px; font-size: 13px;
+}
+.contact-card { text-align: center; }
+footer {
+  text-align: center; color: var(--muted);
+  padding: 30px 15px; border-top: 1px solid var(--line);
   font-size: 13px;
 }
-
-.job-date {
-  color: #718096;
-  font-size: 12px;
-  font-style: italic;
-}
-
-ul {
-  padding-left: 20px;
-}
-
-li {
-  margin-bottom: 5px;
-}
-
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.skill {
-  background: #edf2f8;
-  color: #19365b;
-  padding: 6px 10px;
-  border-radius: 4px;
-  font-size: 12px;
-}
-
-button {
-  display: block;
-  margin: 20px auto;
-  padding: 12px 24px;
-  background: #19365b;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-@media print {
-  body { background: white; padding: 0; }
-  .cv { box-shadow: none; padding: 25px; }
-  button { display: none; }
-}
-
-@media (max-width: 600px) {
-  .cv { padding: 25px 20px; }
-  h1 { font-size: 24px; }
+@media(max-width:700px) {
+  header { justify-content: center; }
+  .hero { flex-direction: column-reverse; text-align: center; padding: 60px 0; }
+  .hero-text { text-align: center; }
+  .actions { justify-content: center; }
+  .stats { grid-template-columns: 1fr; }
+  nav { justify-content: center; }
 }
 </style>
 </head>
-
 <body>
 
-<div class="cv">
-
 <header>
-<h1>HASRI TRI MAYA SARAGIH</h1>
-<div class="subtitle">
-Bachelor of Science in Chemistry | Laboratory Professional
-</div>
-<div class="contact">
-Email: [Your Email] |
-Phone: [Your Phone Number] |
-Location: Tangerang, Indonesia
-</div>
+  <div class="logo">HASRI SARAGIH</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#research">Research</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<section>
-<h2>Professional Summary</h2>
-<p>
-Chemistry graduate with a Bachelor of Science degree and
-hands-on experience in laboratory operations, chemical
-analysis, research activities, and laboratory administration.
-Familiar with laboratory safety, standard operating
-procedures, analytical techniques, and scientific
-documentation. Interested in laboratory analysis, quality
-control, research, and laboratory management.
-</p>
-</section>
+<main>
+  <div class="hero">
+    <div class="hero-text">
+      <div class="eyebrow">Chemistry Graduate | Laboratory Professional</div>
+      <h1>Hasri Tri Maya <span>Saragih</span></h1>
+      <p>
+        A Chemistry graduate with experience in laboratory operations,
+        chemical analysis, research and development, and scientific
+        documentation. Passionate about laboratory management,
+        analytical chemistry, and continuous learning.
+      </p>
+      <div class="actions">
+        <a class="btn" href="#experience">Explore My Experience</a>
+        <a class="btn secondary" href="#contact">Contact Me</a>
+        <a class="btn secondary" href="#" onclick="window.print();return false;">Download PDF</a>
+      </div>
+    </div>
+    <img class="profile" src="profile.jpg" alt="Hasri Tri Maya Saragih">
+  </div>
 
-<section>
-<h2>Professional Experience</h2>
+  <section id="about">
+    <div class="section-label">Introduction</div>
+    <h2>About Me</h2>
+    <p class="about-text">
+      I hold a Bachelor of Science in Chemistry from Universitas Negeri
+      Medan, with a strong academic foundation in laboratory practices
+      and scientific research. My professional experience includes
+      supporting laboratory activities, assisting research projects,
+      conducting analytical procedures, and preparing technical
+      documentation. I value accuracy, teamwork, safety, and
+      continuous professional development.
+    </p>
+    <div class="stats">
+      <div class="stat"><strong>3.58 / 4.00</strong><span>Academic GPA</span></div>
+      <div class="stat"><strong>2023</strong><span>Bachelor's Graduation</span></div>
+      <div class="stat"><strong>Chemistry</strong><span>Academic Background</span></div>
+    </div>
+  </section>
 
-<h3>Laboratory Staff – Universitas Pelita Harapan</h3>
-<div class="job-date">Present | Tangerang, Indonesia</div>
-<ul>
-<li>Support laboratory preparation and daily operations
-for Microteaching, Biology, Physics, and Chemistry laboratories.</li>
-<li>Prepare laboratory equipment, materials, and practical
-activities for students and lecturers.</li>
-<li>Maintain laboratory inventory and administrative
-documentation.</li>
-<li>Support laboratory organization and equipment management.</li>
-</ul>
+  <section id="experience">
+    <div class="section-label">Career Journey</div>
+    <h2>Professional Experience</h2>
 
-<h3>Research and Development Assistant</h3>
-<div class="job-date">February – August 2023</div>
-<ul>
-<li>Conducted research on bioethanol production from
-agricultural waste, including durian and jackfruit seeds.</li>
-<li>Assisted with hydrolysis, glucose analysis, and
-fermentation preparation.</li>
-<li>Monitored experimental parameters including pH,
-temperature, and reaction time.</li>
-<li>Performed laboratory analysis and scientific data
-documentation using Microsoft Excel and research software.</li>
-</ul>
+    <div class="card">
+      <h3>Laboratory Staff – Teacher College</h3>
+      <div class="meta">Universitas Pelita Harapan (UPH) | 2026 – Present</div>
+      <ul>
+        <li>Support laboratory operations across Microteaching, Biology, Physics, and Chemistry laboratories.</li>
+        <li>Assist with laboratory preparation, equipment inventory, and practicum documentation.</li>
+        <li>Help maintain laboratory readiness, organization, and operational procedures.</li>
+      </ul>
+    </div>
 
-<h3>Laboratory Assistant – Universitas Negeri Medan</h3>
-<div class="job-date">September – December 2022</div>
-<ul>
-<li>Assisted Chemistry Separation laboratory practical
-sessions.</li>
-<li>Prepared laboratory equipment, chemicals, and
-practical materials.</li>
-<li>Supported approximately 30 students per session
-during laboratory activities.</li>
-</ul>
+    <div class="card">
+      <h3>Science and Chemistry Tutor</h3>
+      <div class="meta">RBMV | January 2024 – Present</div>
+      <ul>
+        <li>Provide science and chemistry learning support for elementary, junior high, and senior high school students.</li>
+        <li>Prepare learning materials and explain scientific concepts through structured lessons.</li>
+      </ul>
+    </div>
 
-<h3>Cosmetics Analyst Intern – BPOM Medan</h3>
-<div class="job-date">2021</div>
-<ul>
-<li>Participated in laboratory training related to
-cosmetic sample analysis.</li>
-<li>Gained exposure to HPLC analytical techniques.</li>
-<li>Assisted with qualitative testing for hydroquinone,
-mercury, and boric acid.</li>
-<li>Prepared laboratory solutions and supported
-documentation in accordance with laboratory procedures.</li>
-</ul>
-</section>
+    <div class="card">
+      <h3>Research and Development Assistant</h3>
+      <div class="meta">Universitas Negeri Medan | February – August 2023</div>
+      <ul>
+        <li>Supported research on bioethanol production from agricultural waste and starch-based materials.</li>
+        <li>Assisted with hydrolysis, glucose analysis, fermentation preparation, and laboratory experiments.</li>
+        <li>Performed scientific data recording and analysis using Excel and research software.</li>
+        <li>Contributed to research documentation and scientific publication.</li>
+      </ul>
+    </div>
 
-<section>
-<h2>Education</h2>
-<h3>Bachelor of Science in Chemistry</h3>
-<p>Universitas Negeri Medan | 2019 – 2023</p>
-<p>GPA: 3.58 / 4.00</p>
-</section>
+    <div class="card">
+      <h3>Chemistry Laboratory Assistant</h3>
+      <div class="meta">Universitas Negeri Medan | September – December 2022</div>
+      <ul>
+        <li>Assisted students during Separation Chemistry laboratory sessions.</li>
+        <li>Prepared laboratory materials and supported practical activities.</li>
+        <li>Helped ensure laboratory procedures were followed appropriately.</li>
+      </ul>
+    </div>
 
-<section>
-<h2>Research and Publication</h2>
-<h3>Conversion of Pineapple Peel Glucose into Bioethanol
-using SSF Method and SHF Method</h3>
-<p>Jurnal Kimia Riset, 2023</p>
-<p>DOI: 10.20473/jkr.v8i2.50581</p>
-</section>
+    <div class="card">
+      <h3>Cosmetics Analyst Intern</h3>
+      <div class="meta">BPOM Medan | 2021</div>
+      <ul>
+        <li>Received practical exposure to HPLC and cosmetic sample analysis.</li>
+        <li>Observed qualitative testing procedures for selected chemical substances.</li>
+        <li>Assisted with laboratory solutions, documentation, and standard procedures.</li>
+      </ul>
+    </div>
+  </section>
 
-<section>
-<h2>Technical Skills</h2>
-<div class="skills">
-<span class="skill">Laboratory Operations</span>
-<span class="skill">HPLC</span>
-<span class="skill">Chemical Analysis</span>
-<span class="skill">Quality Control</span>
-<span class="skill">SOP Documentation</span>
-<span class="skill">Laboratory Safety</span>
-<span class="skill">Microsoft Excel</span>
-<span class="skill">Spectrophotometry</span>
-<span class="skill">Scientific Research</span>
-<span class="skill">Data Analysis</span>
-</div>
-</section>
+  <section id="education">
+    <div class="section-label">Academic Background</div>
+    <h2>Education</h2>
+    <div class="card">
+      <h3>Bachelor of Science in Chemistry</h3>
+      <div class="meta">Universitas Negeri Medan | 2019 – 2023</div>
+      <p>Degree: Sarjana Sains (S.Si.)</p>
+      <p>GPA: 3.58 / 4.00</p>
+      <p>Academic focus: Chemistry, laboratory analysis, and scientific research.</p>
+    </div>
+  </section>
 
-<section>
-<h2>Additional Experience</h2>
-<h3>Science and Chemistry Tutor</h3>
-<div class="job-date">January 2024 – Present</div>
-<p>
-Provided science and chemistry learning support
-for elementary, junior high, and senior high school students.
-</p>
-</section>
+  <section id="skills">
+    <div class="section-label">Professional Competencies</div>
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <span class="skill">Laboratory Operations</span>
+      <span class="skill">Chemical Analysis</span>
+      <span class="skill">HPLC Exposure</span>
+      <span class="skill">Spectrophotometry</span>
+      <span class="skill">Chromatography</span>
+      <span class="skill">Laboratory Documentation</span>
+      <span class="skill">SOP Implementation</span>
+      <span class="skill">Laboratory Safety Awareness</span>
+      <span class="skill">Research & Development</span>
+      <span class="skill">Quality Control Fundamentals</span>
+      <span class="skill">Microsoft Excel</span>
+      <span class="skill">OriginPro</span>
+      <span class="skill">Mnova</span>
+    </div>
+  </section>
 
-</div>
+  <section id="research">
+    <div class="section-label">Academic Contribution</div>
+    <h2>Research & Publication</h2>
+    <div class="card">
+      <h3>Conversion of Pineapple Peel Glucose into Bioethanol using SSF Method and SHF Method</h3>
+      <div class="meta">Jurnal Kimia Riset | 2023</div>
+      <p>
+        Research publication exploring the conversion of glucose derived
+        from pineapple peel into bioethanol through Separate Hydrolysis
+        and Fermentation (SHF) and Simultaneous Saccharification and
+        Fermentation (SSF) approaches.
+      </p>
+      <p style="margin-top:12px">
+        DOI: <a href="https://doi.org/10.20473/jkr.v8i2.50581" target="_blank" rel="noopener">10.20473/jkr.v8i2.50581</a>
+      </p>
+    </div>
+  </section>
 
-<button onclick="window.print()">
-Download CV as PDF
-</button>
+  <section id="contact">
+    <div class="section-label">Get in Touch</div>
+    <h2>Contact</h2>
+    <div class="card contact-card">
+      <h3>Let's Connect</h3>
+      <p style="margin:12px 0">
+        I am open to professional opportunities, collaboration,
+        and learning experiences in laboratory and scientific fields.
+      </p>
+      <p>Email: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Visit LinkedIn</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Hasri Tri Maya Saragih. All rights reserved.
+</footer>
 
 </body>
 </html>
